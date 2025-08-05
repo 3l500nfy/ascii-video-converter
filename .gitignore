@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+ascii_env/
+*.png
+*.mp4
+movie_ascii_frames/
